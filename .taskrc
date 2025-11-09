@@ -1,0 +1,33 @@
+# Task Management Helper Functions
+# Source this file: source .taskrc
+
+# Update task status in TASKS.md
+update_task() {
+    local task_id="$1"
+    local new_status="$2"
+    echo "📝 Updating Task $task_id to $new_status"
+    # This is a placeholder - actual implementation would use sed/awk
+}
+
+# Show current sprint tasks
+show_sprint() {
+    echo "🎯 Current Sprint Tasks:"
+    grep -A 15 "Current Sprint" TASKS.md
+}
+
+# Show overall progress
+show_progress() {
+    echo "📊 Overall Progress:"
+    grep -A 12 "Overall Progress" TASKS.md
+}
+
+# Add log entry
+log_progress() {
+    local message="$1"
+    local timestamp=$(date "+%Y-%m-%d %H:%M:%S")
+    echo "[$timestamp] $message" >> IMPLEMENTATION_LOG.md
+    echo "✅ Logged: $message"
+}
+
+echo "✅ Task helper functions loaded"
+echo "Available commands: update_task, show_sprint, show_progress, log_progress"

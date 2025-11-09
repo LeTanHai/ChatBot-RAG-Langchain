@@ -1,0 +1,125 @@
+{
+  "summary": {
+    "total_queries": 5,
+    "avg_retrieval_time": 1.9255853652954102,
+    "avg_relevance_score": 0.44666666666666666,
+    "overall_quality": "poor",
+    "excellent_retrievals": 0,
+    "good_retrievals": 0,
+    "fair_retrievals": 1,
+    "poor_retrievals": 4
+  },
+  "recommendations": [
+    "\u26a1 Retrieval is slow. Consider indexing optimization or using Qdrant Cloud.",
+    "\ud83d\udcda Low relevance scores. Consider improving chunk size, using semantic chunking, or adding more documents.",
+    "\ud83d\udd0d Frequent missing information. Add more comprehensive medical documents to cover knowledge gaps.",
+    "\u26a0\ufe0f  Many poor quality retrievals. Review embedding model and chunking strategy."
+  ],
+  "query_metrics": [
+    {
+      "query": "How can I prevent getting the flu?",
+      "num_results": 5,
+      "avg_score": 0.40894273600000003,
+      "retrieval_time": 2.5603091716766357,
+      "avg_relevance": 0.6333333333333333,
+      "context_quality": "fair",
+      "missing_info": [
+        "Information on avoiding crowded places during flu season",
+        "ways to prevent the flu such as vaccination, hygiene practices, avoiding close contact with sick individuals, and other preventive measures",
+        "More comprehensive hygiene practices (e.g., use of hand sanitizer)",
+        "Recommendations on mask-wearing or respiratory etiquette beyond 'cover coughs and sneezes'",
+        "Specific mention of annual flu vaccination as primary prevention",
+        "Details on antiviral medications for prevention or early treatment"
+      ],
+      "redundancy_score": 0.3
+    },
+    {
+      "query": "What are the best ways to boost immunity?",
+      "num_results": 5,
+      "avg_score": 0.34018182,
+      "retrieval_time": 1.7762811183929443,
+      "avg_relevance": 0.26666666666666666,
+      "context_quality": "poor",
+      "missing_info": [
+        "Specific strategies to boost immunity such as nutrition, exercise, sleep, stress management, supplements, or lifestyle changes",
+        "Lifestyle factors affecting immune health (e.g., nutrition, exercise, sleep)",
+        "Evidence-based recommendations for immune support",
+        "Specific lifestyle recommendations to boost immunity (e.g., nutrition, exercise, sleep)",
+        "Hygiene practices beyond fever prevention",
+        "Scientific evidence or guidelines on boosting immunity",
+        "Specific methods or strategies to boost immunity",
+        "Practical advice on immune system support",
+        "Role of vaccinations in immunity",
+        "Explanation of immune system function and how to strengthen it",
+        "Stress management and its impact on immunity",
+        "Information on supplements or vitamins that may support immune function",
+        "Role of supplements or vaccines in enhancing immunity"
+      ],
+      "redundancy_score": 0.2
+    },
+    {
+      "query": "Should I get a flu vaccine?",
+      "num_results": 5,
+      "avg_score": 0.391443406,
+      "retrieval_time": 2.415571928024292,
+      "avg_relevance": 0.43333333333333335,
+      "context_quality": "poor",
+      "missing_info": [
+        "Possible side effects of the flu vaccine",
+        "Potential side effects or contraindications",
+        "recommendations for flu vaccination",
+        "Direct recommendation on getting the flu vaccine",
+        "who should get vaccinated",
+        "Direct recommendation on whether to get a flu vaccine",
+        "Benefits and risks of flu vaccination",
+        "Benefits of the flu vaccine",
+        "Timing and frequency of flu vaccination",
+        "benefits of flu vaccination",
+        "Who should get the flu vaccine",
+        "Who should get the flu vaccine (age groups, risk factors)",
+        "Effectiveness of the flu vaccine",
+        "risks of flu infection without vaccination"
+      ],
+      "redundancy_score": 0.2
+    },
+    {
+      "query": "How to prevent spreading cold to others?",
+      "num_results": 5,
+      "avg_score": 0.397929442,
+      "retrieval_time": 1.4059996604919434,
+      "avg_relevance": 0.7999999999999999,
+      "context_quality": "poor",
+      "missing_info": [
+        "Recommendations on handling shared items and personal hygiene beyond handwashing",
+        "Specific detailed steps on how to prevent spreading a cold to others",
+        "Information on isolation or staying home when symptomatic",
+        "Advice on mask usage or respiratory hygiene",
+        "Guidance on cleaning and disinfecting surfaces"
+      ],
+      "redundancy_score": 0.2
+    },
+    {
+      "query": "What vitamins help prevent illness?",
+      "num_results": 5,
+      "avg_score": 0.305756474,
+      "retrieval_time": 1.4697649478912354,
+      "avg_relevance": 0.10000000000000002,
+      "context_quality": "poor",
+      "missing_info": [
+        "Any clinical guidelines or studies supporting vitamin use for illness prevention",
+        "Information on vitamins that help prevent illness",
+        "Recommended daily intake or sources of these vitamins",
+        "Information on specific vitamins that help prevent illness, such as vitamin C, vitamin D, or others",
+        "Details on how vitamins support immune function or illness prevention",
+        "Evidence or recommendations regarding vitamin supplementation for illness prevention",
+        "Evidence or explanation of how vitamins contribute to illness prevention",
+        "Details on specific vitamins such as Vitamin C, Vitamin D, Zinc, etc.",
+        "Specific vitamins that help prevent illness",
+        "Information on specific vitamins that help prevent illness (e.g., Vitamin C, Vitamin D, Vitamin E, Zinc)",
+        "Recommended daily intake or sources of relevant vitamins",
+        "Evidence or explanation of how vitamins contribute to immune function or illness prevention"
+      ],
+      "redundancy_score": 0.0
+    }
+  ]
+}
